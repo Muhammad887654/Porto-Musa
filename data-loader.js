@@ -40,6 +40,7 @@ async function loadSiteData() {
       skills: [...portfolio.querySelectorAll('skill')].map(skill => ({
         name: getXmlText(skill, 'name'),
         level: Number(skill.getAttribute('level') || 0),
+        link: skill.getAttribute('link') || '',
       })),
       projects: [...portfolio.querySelectorAll('project')].map(project => ({
         title: getXmlText(project, 'title'),

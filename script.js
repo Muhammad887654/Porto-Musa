@@ -64,22 +64,16 @@ const DEFAULT_P = {
   ],
   exp: [
     [
-      "2024 – Sekarang",
-      "Posisi / Peran Anda",
-      "Nama Perusahaan",
-      "Tuliskan pencapaian utama di sini.",
+      "Saat ini",
+      "Halal Advisor",
+      "Pendamping Proses Produk Halal — Edukasi Wafak Indonesia",
+      "Memberikan pendampingan dan edukasi terkait proses produk halal.",
     ],
     [
-      "2022 – 2024",
-      "Posisi Sebelumnya",
-      "Nama Organisasi",
-      "Tanggung jawab dan hasil yang diraih.",
-    ],
-    [
-      "2019 – 2023",
-      "Pendidikan",
-      "Nama Universitas / Sekolah",
-      "Jurusan dan prestasi.",
+      "Pendidikan Tinggi",
+      "S1 Manajemen — Fokus Marketing",
+      "Universitas Muhammadiyah Bandung",
+      "Menempuh pendidikan di Jurusan Manajemen dengan fokus pada marketing.",
     ],
   ],
 };
@@ -102,7 +96,11 @@ function normalizePortfolio(data) {
   }
 
   if (source.skills && source.skills.length) {
-    next.skills = source.skills.map((skill) => [skill.name, Number(skill.level || 0)]);
+    next.skills = source.skills.map((skill) => [
+      skill.name,
+      Number(skill.level || 0),
+      skill.link || "",
+    ]);
   }
 
   if (source.projects && source.projects.length) {
@@ -173,8 +171,12 @@ function renderPortfolio() {
 
   $("#sk").innerHTML = P.skills
     .map(
-      (skill) =>
-        `<div class="skill"><div><span>${skill[0]}</span><span>${skill[1]}%</span></div><div class="bar"><i data-w="${skill[1]}"></i></div></div>`,
+      (skill) => {
+        const name = skill[2]
+          ? `<a href="${skill[2]}" target="_blank" rel="noopener">${skill[0]} ↗</a>`
+          : `<span>${skill[0]}</span>`;
+        return `<div class="skill"><div>${name}<span>${skill[1]}%</span></div><div class="bar"><i data-w="${skill[1]}"></i></div></div>`;
+      },
     )
     .join("");
 

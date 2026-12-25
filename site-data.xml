@@ -83,6 +83,12 @@
       <skill level="75">
         <name>Git &amp; GitHub</name>
       </skill>
+      <skill level="70" link="https://skillshop.credential.net/64893189-1eb4-461b-ace1-a04787795806#acc.Zha5GQ3x">
+        <name>Google Skillshop — Digital Credential 1</name>
+      </skill>
+      <skill level="70" link="https://skillshop.credential.net/85db6232-0c59-4e19-9d90-28197648fff7#acc.3SgjPeGH">
+        <name>Google Skillshop — Digital Credential 2</name>
+      </skill>
     </skills>
 
     <projects>
@@ -109,6 +115,7 @@
         </tags>
         <links>
           <link label="Lihat kode di GitHub">https://github.com/Muhammad887654/qaf-blog</link>
+          <link label="Lihat Live Project">https://qaf-blog.michlemuhammadmichle.workers.dev/</link>
         </links>
       </project>
 
@@ -131,22 +138,22 @@
 
     <experience>
       <entry>
-        <period>2024 – Sekarang</period>
-        <title>Posisi / Peran Anda</title>
-        <organization>Nama Perusahaan</organization>
-        <description>Tuliskan pencapaian utama di sini.</description>
+        <period>15 Desember 2026</period>
+        <title>Certified Risk &amp; Compliance Associate (CRCA)</title>
+        <organization>Skill Development Indonesia — Sertifikasi Non Akademik</organization>
+        <description>Gelar non akademik CRCA. Serial sertifikat #831072026 0123 26095; Nomor SKL 95/SK/01-04.01/12.26. https://www.skilldevelopment.id/sertifikat.php?t=531320f48979eff6</description>
       </entry>
       <entry>
-        <period>2022 – 2024</period>
-        <title>Posisi Sebelumnya</title>
-        <organization>Nama Organisasi</organization>
-        <description>Tanggung jawab dan hasil yang diraih.</description>
+        <period>Saat ini</period>
+        <title>Halal Advisor</title>
+        <organization>Pendamping Proses Produk Halal — Edukasi Wafak Indonesia</organization>
+        <description>Memberikan pendampingan dan edukasi terkait proses produk halal.</description>
       </entry>
       <entry>
-        <period>2019 – 2023</period>
-        <title>Pendidikan</title>
-        <organization>Nama Universitas / Sekolah</organization>
-        <description>Jurusan dan prestasi.</description>
+        <period>Pendidikan Tinggi</period>
+        <title>S1 Manajemen — Fokus Marketing</title>
+        <organization>Universitas Muhammadiyah Bandung</organization>
+        <description>Menempuh pendidikan di Jurusan Manajemen dengan fokus pada marketing.</description>
       </entry>
     </experience>
   </portfolio>
