@@ -27,6 +27,8 @@ const DEFAULT_P = {
     ["Database / Supabase", 65],
     ["Docker", 60],
     ["Git & GitHub", 75],
+    ["Google Analytics Certification (2026)", 70, "https://skillshop.credential.net/64893189-1eb4-461b-ace1-a04787795806#acc.Zha5GQ3x"],
+    ["AI-Powered Performance Ads Certification", 70, "https://skillshop.credential.net/85db6232-0c59-4e19-9d90-28197648fff7#acc.3SgjPeGH"],
   ],
   projects: [
     [
