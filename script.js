@@ -1,13 +1,13 @@
 const DEFAULT_P = {
   name: "Muhamad Saefuloh",
-  roles: ["Data Analyst", "Web Developer", "Dashboard Builder", "Problem Solver"],
+  roles: ["Market Analyst", "Business Development", "Data Analyst", "Web Developer", "Dashboard Builder", "Problem Solver"],
   tagline:
-    "Saya mengubah data menjadi insight lewat dashboard interaktif, dan membangun aplikasi web yang fungsional.",
+    "Saya mengubah data menjadi insight pasar yang terukur untuk mendukung pengambilan keputusan dan strategi Business Development.",
   linkedin: "https://www.linkedin.com/in/muhamad-saefuloh-537a162b7",
   github: "https://github.com/Muhammad887654",
   email: "",
   about:
-    "Saya senang memecah masalah rumit menjadi bagian-bagian kecil, membaca pola dari data, lalu mengubahnya menjadi keputusan yang bisa dijalankan. Lewat dashboard e-commerce dan aplikasi web yang saya bangun, saya melatih cara berpikir analitis dan pemecahan masalah dari hulu ke hilir.",
+    "Analis pasar berbasis data yang menggabungkan Ilmu Data, Keuangan Syariah, dan Rekayasa AI untuk menerjemahkan insight pasar menjadi strategi bisnis yang berdampak. Sertifikasi CRCA® menjadi landasan bagi pendekatan analisis pasar dari aspek risiko, kepatuhan, dan tata kelola, sekaligus melengkapi—bukan menjadi indikator tunggal atau bukti korelasi kausal—atas hasil analisis. Capaian yang dilaporkan meliputi pendampingan lebih dari 50 UMKM dalam proses sertifikasi halal dengan peningkatan kepatuhan sebesar 30–70%, serta membantu mengonboarding 100 investor baru pasar modal syariah. Di Universitas Muhammadiyah Bandung, hasil inisiatif literasi keuangan mahasiswa tercatat meningkat sebesar 50–57%.",
   steps: [
     ["01", "Pahami Masalah", "Merumuskan pertanyaan dan tujuan yang jelas."],
     ["02", "Olah Data", "Membersihkan dan menyusun data agar siap dianalisis."],
@@ -66,6 +66,18 @@ const DEFAULT_P = {
   ],
   exp: [
     [
+      "15 Desember 2026",
+      "Certified Risk & Compliance Associate (CRCA)",
+      "Skill Development Indonesia — Sertifikasi Non Akademik",
+      "Gelar non akademik CRCA.",
+    ],
+    [
+      "Program Beasiswa Intensif",
+      "AI Engineer Cohort",
+      "Dicoding Academy — Program Pijak bekerja sama dengan IBM SkillsBuild",
+      "Mengikuti program beasiswa intensif AI Engineer Cohort.",
+    ],
+    [
       "Saat ini",
       "Halal Advisor",
       "Pendamping Proses Produk Halal — Edukasi Wafak Indonesia",
@@ -95,6 +107,9 @@ function normalizePortfolio(data) {
     next.github = source.profile.github || next.github;
     next.email = source.profile.email || next.email;
     next.about = source.profile.about || next.about;
+    if (Array.isArray(source.profile.roles) && source.profile.roles.length) {
+      next.roles = source.profile.roles;
+    }
   }
 
   if (source.skills && source.skills.length) {

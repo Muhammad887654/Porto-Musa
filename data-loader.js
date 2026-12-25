@@ -31,6 +31,7 @@ async function loadSiteData() {
     portfolio: {
       profile: {
         name: getXmlText(portfolio, 'name'),
+        roles: [...portfolio.querySelectorAll('profile roles role')].map(role => role.textContent.trim()),
         tagline: getXmlText(portfolio, 'tagline'),
         linkedin: getXmlText(portfolio, 'linkedin'),
         github: getXmlText(portfolio, 'github'),
